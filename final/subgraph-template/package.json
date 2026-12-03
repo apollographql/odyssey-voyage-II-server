@@ -20,7 +20,7 @@
     "@apollo/datasource-rest": "^6.4.1",
     "@apollo/server": "^5.5.1",
     "@apollo/subgraph": "^2.15.1",
-    "axios": "^1.21.0",
+    "axios": "^1.20.0",
     "graphql": "^16.11.0",
     "graphql-tag": "^2.12.7"
   },
