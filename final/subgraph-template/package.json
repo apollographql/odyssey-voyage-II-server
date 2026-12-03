@@ -21,7 +21,7 @@
     "@apollo/server": "^5.5.1",
     "@apollo/subgraph": "^2.15.1",
     "axios": "^1.21.0",
-    "graphql": "^16.11.0",
+    "graphql": "^17.0.0",
     "graphql-tag": "^2.12.7"
   },
   "devDependencies": {
