@@ -22,7 +22,7 @@
   "license": "ISC",
   "dependencies": {
     "@apollo/datasource-rest": "^6.4.1",
-    "@apollo/server": "^5.5.1",
+    "@apollo/server": "^6.0.0",
     "@apollo/subgraph": "^2.15.1",
     "axios": "^1.21.0",
     "concurrently": "^10.0.6",
