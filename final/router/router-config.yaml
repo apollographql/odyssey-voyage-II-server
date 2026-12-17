@@ -3,8 +3,9 @@ include_subgraph_errors:
 headers:
   all:
     request:
-      - propagate:
-          named: "Authorization"
+      operations:
+        - propagate:
+            named: "Authorization"
 cors:
   policies:
     - origins:
