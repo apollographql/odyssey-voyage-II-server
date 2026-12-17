@@ -1,2 +1,8 @@
 include_subgraph_errors:
   all: true # Propagate errors from all subgraphs
+headers:
+  all:
+    request:
+      operations:
+        - propagate:
+            named: "Authorization"
