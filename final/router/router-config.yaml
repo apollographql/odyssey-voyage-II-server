@@ -3,10 +3,11 @@ include_subgraph_errors:
 headers:
   all:
     request:
-      - propagate:
-          named: "Authorization"
+      operations:
+        - propagate:
+            named: "Authorization"
 cors:
   policies:
     - origins:
         - http://localhost:3000 # Allows any locally-running client to run against your Router
-        - https://studio.apollographql.com # Allows Apollo Studio to still run queries against your Router
+        - https://studio.apollographql.com # Allows Studio to still run queries against your Router
