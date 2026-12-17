@@ -11,6 +11,8 @@ const { AuthenticationError } = require("./utils/errors");
 const typeDefs = gql(readFileSync("./schema.graphql", { encoding: "utf-8" }));
 const resolvers = require("./resolvers");
 
+const AccountsAPI = require("./datasources/accounts");
+
 async function startApolloServer() {
   const server = new ApolloServer({
     schema: buildSubgraphSchema([{ typeDefs, resolvers }]),
@@ -41,7 +43,7 @@ async function startApolloServer() {
         return {
           ...userInfo,
           dataSources: {
-            // TODO: add data sources here
+            accountsAPI: new AccountsAPI({ cache }),
           },
         };
       },
